@@ -1,0 +1,19 @@
+# Core LangChain & Environment Management
+langchain
+langchain-core
+python-dotenv
+
+# Closed-Source Provider Integrations
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+
+# Open-Source Hugging Face & Local Inference
+langchain-huggingface
+transformers
+huggingface-hub
+sentence-transformers
+
+# Numerical & Similarity Utilities
+numpy
+scikit-learn
