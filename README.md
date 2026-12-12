@@ -159,7 +159,7 @@ flowchart LR
 
 ```text
 .
-├── 01_genai_fundamentals/
+├── Models/
 ├── 02_langchain_fundamentals/
 ├── 03_prompts_and_output_handling/
 ├── 04_chains_and_runnables/
@@ -188,6 +188,7 @@ Create a `.env` file in the project root (never commit it):
 ```env
 OPENAI_API_KEY=your_key_here
 GOOGLE_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
 HUGGINGFACEHUB_API_TOKEN=your_key_here
 ```
 
