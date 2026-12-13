@@ -30,8 +30,8 @@ It continues my earlier work: [Deep Learning](<https://github.com/Shubh-0077/Dee
 | Section | Lectures | Status |
 | :--- | :---: | :---: |
 | Generative AI Fundamentals | 1–2 | ✅ |
-| LangChain Fundamentals | 3–5 | 🚧 |
-| Prompts & Output Handling | 6–8 | ⬜ |
+| LangChain Fundamentals | 3–5 | ✅ |
+| Prompts & Output Handling | 6–8 | 🚧 |
 | Chains & Runnables | 9–11 | ⬜ |
 | Document Processing & Retrieval | 12–15 | ⬜ |
 | Retrieval-Augmented Generation (RAG) | 16–17 | ⬜ |
@@ -70,9 +70,9 @@ flowchart LR
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **3. Introduction to LangChain**: framework overview, installation, first LLM call | ⬜ |
-| **4. Core Components of LangChain**: models, prompts, chains, memory, indexes, agents | ⬜ |
-| **5. LangChain Models**: LLMs vs chat models, embedding models, provider integrations | ⬜ |
+| **3. Introduction to LangChain**: framework overview, installation, first LLM call | ✅ |
+| **4. Core Components of LangChain**: models, prompts, chains, memory, indexes, agents | ✅ |
+| **5. LangChain Models**: LLMs vs chat models, embedding models, provider integrations | ✅ |
 
 ### 3. Prompts & Output Handling
 
