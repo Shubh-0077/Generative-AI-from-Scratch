@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "Summarize the research paper '{paper_input}' using a {style_input} approach at a {length_input} length.\n\nGuidelines:\n1. Include key equations and intuitive code examples where relevant.\n2. Use relatable analogies to clarify abstract concepts.\n3. If specific details are unavailable, state 'Insufficient information available' rather than guessing.\n4. Keep the tone clear and aligned with the requested style.",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

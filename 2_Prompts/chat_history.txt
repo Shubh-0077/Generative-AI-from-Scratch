@@ -1,0 +1,2 @@
+HumanMessage(content="I would like to request a refund for order #98765.")
+AIMessage(content="Your refund request for order #98765 has been submitted and will process within 3 to 5 business days.")
