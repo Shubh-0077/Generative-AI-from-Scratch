@@ -31,11 +31,11 @@ It continues my earlier work: [Deep Learning](<https://github.com/Shubh-0077/Dee
 | :--- | :---: | :---: |
 | Generative AI Fundamentals | 1–2 | ✅ |
 | LangChain Fundamentals | 3–5 | ✅ |
-| Prompts & Output Handling | 6–8 | 🚧 |
-| Chains & Runnables | 9–11 | ⬜ |
-| Document Processing & Retrieval | 12–15 | ⬜ |
-| Retrieval-Augmented Generation (RAG) | 16–17 | ⬜ |
-| AI Agents & Tool Integration | 18–20 | ⬜ |
+| Prompts & Output Handling | 6–8 | ✅ |
+| Chains & Runnables | 9–11 | ✅ |
+| Document Processing & Retrieval | 12–15 | ✅ |
+| Retrieval-Augmented Generation (RAG) | 16–17 | ✅ |
+| AI Agents & Tool Integration | 18–20 | 🚧 |
 | Local LLMs | 21 | ⬜ |
 
 ✅ done · 🚧 in progress · ⬜ pending
@@ -78,33 +78,33 @@ flowchart LR
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **6. Prompt Engineering with LangChain**: `PromptTemplate`, `ChatPromptTemplate`, `MessagesPlaceholder` | ⬜ |
-| **7. Structured Output in LangChain**: `with_structured_output`, `TypedDict`, Pydantic, JSON schema | ⬜ |
-| **8. Output Parsers in LangChain**: `StrOutputParser`, `JsonOutputParser`, `PydanticOutputParser` | ⬜ |
+| **6. Prompt Engineering with LangChain**: `PromptTemplate`, `ChatPromptTemplate`, `MessagesPlaceholder` | ✅ |
+| **7. Structured Output in LangChain**: `with_structured_output`, `TypedDict`, Pydantic, JSON schema | ✅ |
+| **8. Output Parsers in LangChain**: `StrOutputParser`, `JsonOutputParser`, `PydanticOutputParser` | ✅ |
 
 ### 4. Chains & Runnables
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **9. Chains in LangChain**: simple, sequential, parallel, conditional chains | ⬜ |
-| **10. LangChain Runnables – Part 1**: Runnable interface, task-specific and primitive runnables | ⬜ |
-| **11. LangChain Runnables – Part 2**: `RunnableSequence`, `RunnableParallel`, `RunnablePassthrough`, `RunnableLambda`, `RunnableBranch` | ⬜ |
+| **9. Chains in LangChain**: simple, sequential, parallel, conditional chains | ✅ |
+| **10. LangChain Runnables – Part 1**: Runnable interface, task-specific and primitive runnables | ✅ |
+| **11. LangChain Runnables – Part 2**: `RunnableSequence`, `RunnableParallel`, `RunnablePassthrough`, `RunnableLambda`, `RunnableBranch` | ✅ |
 
 ### 5. Document Processing & Retrieval
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **12. Document Loaders in LangChain**: text, PDF, web and directory loaders | ⬜ |
-| **13. Text Splitters in LangChain**: chunking strategies, chunk size and overlap | ⬜ |
-| **14. Vector Stores in LangChain**: embeddings, similarity search, Chroma / FAISS | ⬜ |
-| **15. Retrievers in LangChain**: vector store retriever, MMR, multi-query, contextual compression | ⬜ |
+| **12. Document Loaders in LangChain**: text, PDF, web and directory loaders | ✅ |
+| **13. Text Splitters in LangChain**: chunking strategies, chunk size and overlap | ✅ |
+| **14. Vector Stores in LangChain**: embeddings, similarity search, Chroma / FAISS | ✅ |
+| **15. Retrievers in LangChain**: vector store retriever, MMR, multi-query, contextual compression | ✅ |
 
 ### 6. Retrieval-Augmented Generation (RAG)
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **16. Retrieval-Augmented Generation (RAG)**: indexing, retrieval, augmentation, generation | ⬜ |
-| **17. Building a YouTube RAG Chatbot using LangChain**: transcript ingestion, chunking, retrieval, Q&A chain | ⬜ |
+| **16. Retrieval-Augmented Generation (RAG)**: indexing, retrieval, augmentation, generation | ✅ |
+| **17. Building a YouTube RAG Chatbot using LangChain**: transcript ingestion, chunking, retrieval, Q&A chain | ✅ |
 
 ```mermaid
 flowchart LR
