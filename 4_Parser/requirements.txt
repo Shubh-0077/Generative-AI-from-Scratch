@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-groq
+langchain-huggingface
+huggingface-hub
+pydantic
+python-dotenv
